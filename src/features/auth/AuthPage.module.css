@@ -1,0 +1,28 @@
+.page {
+  display: flex;
+  justify-content: center;
+  padding-block: 4rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2.5rem;
+  background-color: var(--clr-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--clr-border);
+  width: min(24rem, 100%);
+  text-align: center;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  color: var(--clr-text-muted);
+  font-size: 0.9375rem;
+}
