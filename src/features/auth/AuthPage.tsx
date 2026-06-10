@@ -16,7 +16,7 @@ export function AuthPage() {
     <div className={styles.page}>
       <div className={styles.card}>
         <h1 className={styles.title}>Sign in to Jobly</h1>
-        <p className={styles.subtitle}>Access your personalized job feed and saved listings.</p>
+        <p className={styles.subtitle}>Access your job feed and saved listings.</p>
         <Button variant="accent" onClick={handleSignIn}>Sign in</Button>
       </div>
     </div>
